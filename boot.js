@@ -6,7 +6,7 @@
     broken: "링크가 잘렸거나 바뀐 것 같아요. 보낸 사람에게 다시 받아 주세요.",
     old: "이 브라우저에선 열 수 없어요. 최신 크롬이나 사파리로 열어 주세요.",
   }
-  function show(code) { if (view) { view.destroy(); view = null } document.title = "케이크 선물이 도착했어요 · Make a Wish"; root.innerHTML = '<p class="mw-msg">' + (MSG[code] || MSG.broken) + "</p>" }
+  function show(code) { if (view) { view.destroy(); view = null } document.title = "케이크 꾸며서 보냈어요 · Make a Wish"; root.innerHTML = '<p class="mw-msg">' + (MSG[code] || MSG.broken) + "</p>" }
   function go() {
     kit.unpackGift(location.hash).then(function (g) {
       if (view) view.destroy()
